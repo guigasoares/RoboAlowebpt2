@@ -1,0 +1,118 @@
+﻿etapa;lado;tipo;campo;valor_a;valor_b;categoria
+dados_entrada;input;values_changed;root['momento_calculo'];2026-04-08 18:27:09.441000+00:00;2026-04-09 20:13:35.763000+00:00;outras
+dados_entrada;input;values_changed;root['comissao'][0];0.15;0.1;outras
+otimizacao;input;values_changed;root['input_otimizacao']['NroCotacaoOriginal'];1163218884;1163755324;otimizacao
+otimizacao;input;values_changed;root['input_otimizacao']['FatorOtimizacaoOriginal'];0.8114;1.05;otimizacao
+otimizacao;input;values_changed;root['input_otimizacao']['GrupoTelemetria'];G1;Sem Grupo;otimizacao
+otimizacao;input;values_changed;root['input_otimizacao']['ID'];03001163218884000001;03001163755324000001;otimizacao
+otimizacao;input;values_changed;root['input_otimizacao']['PercComissao'];0.15;0.1;otimizacao
+otimizacao;input;values_changed;root['input_otimizacao']['ScoreBvs'];477;-999;otimizacao
+otimizacao;input;values_changed;root['input_otimizacao']['PrmLiqAssistencias'];465.49;383.12;otimizacao
+otimizacao;input;values_changed;root['input_otimizacao']['PrmLiqCascoDet'];1148.81;1359.39;otimizacao
+otimizacao;input;values_changed;root['input_otimizacao']['PrmLiqCascoMer'];855.07;1010.84;otimizacao
+otimizacao;input;values_changed;root['input_otimizacao']['PrmLiqDC'];59.88;56.56;otimizacao
+otimizacao;input;values_changed;root['input_otimizacao']['PrmLiqDm'];653.68;778.07;otimizacao
+otimizacao;input;values_changed;root['input_otimizacao']['PrmLiqInvalid'];20.78;19.62;otimizacao
+otimizacao;input;values_changed;root['input_otimizacao']['PrmLiqMorte'];29.43;27.8;otimizacao
+otimizacao;input;values_changed;root['input_otimizacao']['PrmLiqTotal'];2084.33;2276.01;otimizacao
+otimizacao;input;values_changed;root['input_otimizacao']['PrmRiscoCascoDet'];692.37;870.79;otimizacao
+otimizacao;input;values_changed;root['input_otimizacao']['PrmRiscoCascoMer'];768.56;966.81;otimizacao
+otimizacao;input;values_changed;root['input_otimizacao']['PrmRiscoDMMer'];321.45;406.03;otimizacao
+otimizacao;input;values_changed;root['input_otimizacao']['PrmRiscoTotal'];1115.72;1398.55;otimizacao
+otimizacao;input;values_changed;root['input_otimizacao']['PremioRiscoCascoAtuarial'];581.16;730.78;otimizacao
+otimizacao;input;values_changed;root['input_otimizacao']['PremioRiscoRCFDMAtuarial'];313.14;395.54;otimizacao
+otimizacao;input;values_changed;root['input_otimizacao']['PrmRiscoTecnicoColisaoPPMer'];212.23;268.08;otimizacao
+otimizacao;input;values_changed;root['input_otimizacao']['PrmRiscoTecnicoColisaoPTMer'];505.7;638.76;otimizacao
+otimizacao;input;values_changed;root['input_otimizacao']['PrmRiscoTecnicoRouboFurtoPTMer'];35.46;44.8;otimizacao
+otimizacao;input;values_changed;root['input_otimizacao']['PrmRiscoTecnicoRcfDmMER'];321.45;406.03;otimizacao
+otimizacao;input;values_changed;root['input_otimizacao']['CustoPrestador'];268.93;227.17;otimizacao
+otimizacao;input;values_changed;root['input_otimizacao']['CustoPrestador_MarkUp'];272.57;230.81;otimizacao
+otimizacao;input;values_changed;root['input_otimizacao']['PremioRiscoAtuarialTotal'];1188.94;1379.2;otimizacao
+otimizacao;input;values_changed;root['input_otimizacao']['CodCorretor'];500015302;500073487;otimizacao
+otimizacao;input;values_changed;root['input_otimizacao']['CodExecutivo'];1906;1713;otimizacao
+otimizacao;input;values_changed;root['input_otimizacao']['coberturaAdcs'][0]['vlrPremio'];40.15;37.92;otimizacao
+otimizacao;input;values_changed;root['input_otimizacao']['coberturaAdcs'][0]['vlrPremioAnual'];40.15;37.92;otimizacao
+otimizacao;input;values_changed;root['input_otimizacao']['coberturaAdcs'][1]['vlrPremio'];40.15;37.92;otimizacao
+otimizacao;input;values_changed;root['input_otimizacao']['coberturaAdcs'][1]['vlrPremioAnual'];40.15;37.92;otimizacao
+otimizacao;input;values_changed;root['input_otimizacao']['coberturaAdcs'][2]['vlrPremio'];33.0;31.17;otimizacao
+otimizacao;input;values_changed;root['input_otimizacao']['coberturaAdcs'][2]['vlrPremioAnual'];33.0;31.17;otimizacao
+otimizacao;input;values_changed;root['input_otimizacao']['coberturaAdcs'][3]['vlrPremio'];33.0;31.17;otimizacao
+otimizacao;input;values_changed;root['input_otimizacao']['coberturaAdcs'][3]['vlrPremioAnual'];33.0;31.17;otimizacao
+otimizacao;input;values_changed;root['input_otimizacao']['coberturaAdcs'][4]['vlrPremio'];56.78;53.62;otimizacao
+otimizacao;input;values_changed;root['input_otimizacao']['coberturaAdcs'][4]['vlrPremioAnual'];56.78;53.62;otimizacao
+otimizacao;input;values_changed;root['input_otimizacao']['coberturaAdcs'][5]['vlrPremio'];56.78;53.62;otimizacao
+otimizacao;input;values_changed;root['input_otimizacao']['coberturaAdcs'][5]['vlrPremioAnual'];56.78;53.62;otimizacao
+otimizacao;input;values_changed;root['input_otimizacao']['coberturaAdcs'][6]['codCoberturaAdc'];108;106;otimizacao
+otimizacao;input;values_changed;root['input_otimizacao']['coberturaAdcs'][6]['vlrIS'];5000.0;0.0;otimizacao
+otimizacao;input;values_changed;root['input_otimizacao']['coberturaAdcs'][6]['vlrPremio'];60.13;0.0;otimizacao
+otimizacao;input;values_changed;root['input_otimizacao']['coberturaAdcs'][6]['vlrPremioAnual'];60.13;0.0;otimizacao
+otimizacao;input;values_changed;root['input_otimizacao']['coberturaAdcs'][6]['vlrPremioTecnico'];44.88;0.0;otimizacao
+otimizacao;input;values_changed;root['input_otimizacao']['coberturaAdcs'][7]['codCoberturaAdc'];108;106;otimizacao
+otimizacao;input;values_changed;root['input_otimizacao']['coberturaAdcs'][7]['vlrIS'];5000.0;0.0;otimizacao
+otimizacao;input;values_changed;root['input_otimizacao']['coberturaAdcs'][7]['vlrPremio'];60.13;0.0;otimizacao
+otimizacao;input;values_changed;root['input_otimizacao']['coberturaAdcs'][7]['vlrPremioAnual'];60.13;0.0;otimizacao
+otimizacao;input;values_changed;root['input_otimizacao']['coberturaAdcs'][7]['vlrPremioTecnico'];44.88;0.0;otimizacao
+otimizacao;input;values_changed;root['input_otimizacao']['coberturaAdcs'][8]['codCoberturaAdc'];342;330;otimizacao
+otimizacao;input;values_changed;root['input_otimizacao']['coberturaAdcs'][8]['vlrPremio'];259.21;244.81;otimizacao
+otimizacao;input;values_changed;root['input_otimizacao']['coberturaAdcs'][8]['vlrPremioAnual'];259.21;244.81;otimizacao
+otimizacao;input;values_changed;root['input_otimizacao']['coberturaAdcs'][9]['codCoberturaAdc'];342;330;otimizacao
+otimizacao;input;values_changed;root['input_otimizacao']['coberturaAdcs'][9]['vlrPremio'];259.21;244.81;otimizacao
+otimizacao;input;values_changed;root['input_otimizacao']['coberturaAdcs'][9]['vlrPremioAnual'];259.21;244.81;otimizacao
+otimizacao;output;values_changed;root['results'][0]['versionId'];59548315;58646438;otimizacao
+otimizacao;output;values_changed;root['results'][0]['quoteId'];950bd55e-d1f7-480a-b8ef-6d692ecad63b;5f258b70-9e45-492a-81a2-f73a5e1b2f9b;otimizacao
+otimizacao;output;values_changed;root['results'][0]['Earnings Expectation'];20.1206023333424;1.1301563249235016;otimizacao
+otimizacao;output;values_changed;root['results'][0]['Earnix Factor'];0.8114;1.05;otimizacao
+otimizacao;output;values_changed;root['results'][0]['Earnix Test Group'];Earnix ScoreRF;Price Test 5%;otimizacao
+otimizacao;output;values_changed;root['results'][0]['Margin Parameter'];1620.01629092934;410.8165485000006;otimizacao
+otimizacao;output;values_changed;root['results'][0]['Origination Demand'];0.01242;0.002751;otimizacao
+otimizacao;output;values_changed;root['results'][0]['Premium Parameter'];1620.01629092934;2389.8105000000005;otimizacao
+otimizacao;output;values_changed;root['results'][0]['Actuarial Cost Parameter'];1188.94;1379.2;otimizacao
+otimizacao;output;values_changed;root['results'][0]['Optimized Hull Premium'];693.803798;1061.382;otimizacao
+otimizacao;output;values_changed;root['results'][0]['Premium by IS'];0.04735781954307004;0.0698611582086062;otimizacao
+otimizacao;output;values_changed;root['results'][0]['Premium by Risk'];1.3625719472213398;1.7327512325986083;otimizacao
+premio_liquido;output;values_changed;root['premio_garantias'][0]['premium'];693.8;1061.38;premio
+premio_liquido;output;values_changed;root['premio_garantias'][0]['annualPremium'];693.8;1061.38;premio
+premio_liquido;output;values_changed;root['premio_garantias'][2]['premium'];530.4;816.97;premio
+premio_liquido;output;values_changed;root['premio_garantias'][2]['annualPremium'];530.4;816.97;premio
+premio_liquido;output;values_changed;root['premio_garantias'][3]['premium'];48.59;59.39;premio
+premio_liquido;output;values_changed;root['premio_garantias'][3]['annualPremium'];48.59;59.39;premio
+premio_liquido;output;values_changed;root['premio_garantias'][4]['premium'];23.88;29.19;premio
+premio_liquido;output;values_changed;root['premio_garantias'][4]['annualPremium'];23.88;29.19;premio
+premio_liquido;output;values_changed;root['premio_garantias'][5]['premium'];16.86;20.6;premio
+premio_liquido;output;values_changed;root['premio_garantias'][5]['annualPremium'];16.86;20.6;premio
+premio_liquido;output;values_changed;root['premio_garantias'][6]['premium'];932.14;1427.36;premio
+premio_liquido;output;values_changed;root['premio_garantias'][6]['annualPremium'];932.14;1427.36;premio
+premio_liquido;output;values_changed;root['premio_garantias'][8]['premium'];530.4;816.97;premio
+premio_liquido;output;values_changed;root['premio_garantias'][8]['annualPremium'];530.4;816.97;premio
+premio_liquido;output;values_changed;root['premio_garantias'][9]['premium'];48.59;59.39;premio
+premio_liquido;output;values_changed;root['premio_garantias'][9]['annualPremium'];48.59;59.39;premio
+premio_liquido;output;values_changed;root['premio_garantias'][10]['premium'];23.88;29.19;premio
+premio_liquido;output;values_changed;root['premio_garantias'][10]['annualPremium'];23.88;29.19;premio
+premio_liquido;output;values_changed;root['premio_garantias'][11]['premium'];16.86;20.6;premio
+premio_liquido;output;values_changed;root['premio_garantias'][11]['annualPremium'];16.86;20.6;premio
+premio_liquido;output;values_changed;root['premio_adicionais'][0]['premium'];40.15;37.92;premio
+premio_liquido;output;values_changed;root['premio_adicionais'][0]['annualPremium'];40.15;37.92;premio
+premio_liquido;output;values_changed;root['premio_adicionais'][1]['premium'];40.15;37.92;premio
+premio_liquido;output;values_changed;root['premio_adicionais'][1]['annualPremium'];40.15;37.92;premio
+premio_liquido;output;values_changed;root['premio_adicionais'][2]['premium'];33.0;31.17;premio
+premio_liquido;output;values_changed;root['premio_adicionais'][2]['annualPremium'];33.0;31.17;premio
+premio_liquido;output;values_changed;root['premio_adicionais'][3]['premium'];33.0;31.17;premio
+premio_liquido;output;values_changed;root['premio_adicionais'][3]['annualPremium'];33.0;31.17;premio
+premio_liquido;output;values_changed;root['premio_adicionais'][4]['premium'];68.0;64.22;premio
+premio_liquido;output;values_changed;root['premio_adicionais'][4]['annualPremium'];68.0;64.22;premio
+premio_liquido;output;values_changed;root['premio_adicionais'][5]['premium'];68.0;64.22;premio
+premio_liquido;output;values_changed;root['premio_adicionais'][5]['annualPremium'];68.0;64.22;premio
+premio_liquido;output;values_changed;root['premio_adicionais'][6]['_id'];108;106;premio
+premio_liquido;output;values_changed;root['premio_adicionais'][6]['sumInsured'];5000.0;0.0;premio
+premio_liquido;output;values_changed;root['premio_adicionais'][6]['premium'];60.13;0.0;premio
+premio_liquido;output;values_changed;root['premio_adicionais'][6]['annualPremium'];60.13;0.0;premio
+premio_liquido;output;values_changed;root['premio_adicionais'][7]['_id'];108;106;premio
+premio_liquido;output;values_changed;root['premio_adicionais'][7]['sumInsured'];5000.0;0.0;premio
+premio_liquido;output;values_changed;root['premio_adicionais'][7]['premium'];60.13;0.0;premio
+premio_liquido;output;values_changed;root['premio_adicionais'][7]['annualPremium'];60.13;0.0;premio
+premio_liquido;output;values_changed;root['premio_adicionais'][8]['_id'];342;330;premio
+premio_liquido;output;values_changed;root['premio_adicionais'][8]['premium'];259.21;244.81;premio
+premio_liquido;output;values_changed;root['premio_adicionais'][8]['annualPremium'];259.21;244.81;premio
+premio_liquido;output;values_changed;root['premio_adicionais'][9]['_id'];342;330;premio
+premio_liquido;output;values_changed;root['premio_adicionais'][9]['premium'];259.21;244.81;premio
+premio_liquido;output;values_changed;root['premio_adicionais'][9]['annualPremium'];259.21;244.81;premio
